@@ -23,6 +23,7 @@ import type * as passwordResetEmail from "../passwordResetEmail.js";
 import type * as provisionUsers from "../provisionUsers.js";
 import type * as sales from "../sales.js";
 import type * as seed from "../seed.js";
+import type * as seedTestUsers from "../seedTestUsers.js";
 import type * as seguimientos from "../seguimientos.js";
 import type * as users from "../users.js";
 
@@ -48,6 +49,7 @@ declare const fullApi: ApiFromModules<{
   provisionUsers: typeof provisionUsers;
   sales: typeof sales;
   seed: typeof seed;
+  seedTestUsers: typeof seedTestUsers;
   seguimientos: typeof seguimientos;
   users: typeof users;
 }>;
