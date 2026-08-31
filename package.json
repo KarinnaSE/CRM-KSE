@@ -13,7 +13,10 @@
     "convex:dev": "convex dev",
     "convex:deploy": "convex deploy",
     "check:prod-env": "node scripts/check-prod-env.mjs",
-    "verify": "npm run lint && npm run build && npx tsc --noEmit"
+    "verify": "npm run lint && npm run build && npx tsc --noEmit",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "e2e:report": "playwright show-report"
   },
   "dependencies": {
     "@auth/core": "0.41.3",
@@ -24,6 +27,7 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.62.1",
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",

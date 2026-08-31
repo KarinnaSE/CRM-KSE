@@ -46,6 +46,12 @@ yarn-error.log*
 /.playwright-mcp/
 .claude/settings.local.json
 
+# Playwright (E2E)
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/blob-report/
+
 # artefactos internos del proceso de planificación/auditoría (no se publican)
 /plan.txt
 /audit.txt
